@@ -14,11 +14,12 @@ Welcome to my official GitHub profile! I am an independent modder creating **CLE
 ---
 
 ## ⭐ Featured Mods
-* **[Modern Surf Fly — Precision Airbreak & Noclip Hover](../GTA-SA-Modern-Surf-Fly-SAMP):** Zero-gravity mid-air hover and noclip with mouse wheel speed control (`1%–100%`) and SA:MP chat lock.
-* **[Vehicle Cruise Control — Smooth Speed Limiter & Cinematic Mode](../GTA-SA-Vehicle-Cruise-Control-SAMP):** Smooth speed lock (`15–220 km/h`) with mouse wheel adjustment and `F7` cinematic HUD toggle.
-* **[No Vehicle Camera Auto-Center](../GTA-SA-No-Vehicle-Camera-Auto-Center):** MoonLoader Lua script that stops the vehicle camera from snapping back while driving.
-* **[FPV Drone OSD & First-Person Camera](../GTA-SA-FPV-Drone-OSD-SAMP):** Turns RC vehicles into realistic FPV freestyle drones with a Betaflight-style OSD.
-* **[Surfly Mod — Vehicle Gravity & Collision Fix](../Surfly-Mod---Vehicle-Gravity-Collision-Fix):** Restores proper vehicle collision and gravity physics upon deactivation.
+* **[Modern Surf Fly — Precision Airbreak & Noclip Hover](/ChasityMods/GTA-SA-Modern-Surf-Fly-SAMP):** Zero-gravity mid-air hover and noclip with mouse wheel speed control (`1%–100%`) and SA:MP chat lock.
+* **[Vehicle Cruise Control — Smooth Speed Limiter & Cinematic Mode](/ChasityMods/GTA-SA-Vehicle-Cruise-Control-SAMP):** Smooth speed lock (`15–220 km/h`) with mouse wheel adjustment and `F7` cinematic HUD toggle.
+* **[No Vehicle Camera Auto-Center](/ChasityMods/GTA-SA-No-Vehicle-Camera-Auto-Center):** MoonLoader Lua script that stops the vehicle camera from snapping back while driving.
+* **[FPV Drone OSD & First-Person Camera](/ChasityMods/GTA-SA-FPV-Drone-OSD-SAMP):** Turns RC vehicles into realistic FPV freestyle drones with a Betaflight-style OSD.
+* **[Surfly Mod — Vehicle Gravity & Collision Fix](/ChasityMods/Surfly-Mod---Vehicle-Gravity-Collision-Fix):** Restores proper vehicle collision and gravity physics upon deactivation.
+
 
 ---
 
