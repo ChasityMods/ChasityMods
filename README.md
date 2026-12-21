@@ -1,6 +1,6 @@
 # Hey there, I'm Chasity! 👋
 
-Welcome to my official GitHub profile! I am an independent modder creating **MoonLoader (Lua)** **CLEO**, , and **Texture** mods for **Grand Theft Auto: San Andreas** and **SA:MP (0.3.7-R5)**.
+Welcome to my official GitHub profile! I am an independent modder creating **(Lua)** **CLEO** & **Texture** mods for **Grand Theft Auto: San Andreas** and **SA:MP (0.3.7-R5)**.
 
 🔗 **Official Modding Profile:** [View all my mods & videos on LibertyCity](https://libertycity.net/user/Chasity/)
 
