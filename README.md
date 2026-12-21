@@ -14,11 +14,11 @@ Welcome to my official GitHub profile! I am an independent modder creating **Moo
 ---
 
 ## ⭐ Featured Mods (Latest Releases)
-* **[Live Handling Manager](/ChasityMods/GTA-SA-Live-Handling-Manager):** Edit, paste, save, and switch vehicle handling lines live in-game without restarting.
-* **[GTA Selector](/ChasityMods/GTA-SA-Selector-Skin-Vehicle-Spawner):** Visual menu for browsing and spawning peds and vehicles with offline preview images.
-* **[GPS Voice Navigation](/ChasityMods/GTA-SA-GPS-Voice-Navigation-SAMP):** Pure Lua navigation featuring road pathfinding, voice callouts, and minimap routes.
-* **[GTA Graffiti Tags](/ChasityMods/GTA-SA-Graffiti-Tags-SAMP):** Spray local gang tags on walls for cinematic shots and roleplay edits.
-* **[No Vehicle Camera Auto-Center](/ChasityMods/GTA-SA-No-Vehicle-Camera-Auto-Center):** Keeps the vehicle camera locked where you aim while driving.
+* **[Live Handling Manager](https://github.com/ChasityMods/GTA-SA-Live-Handling-Manager):** Edit, paste, save, and switch vehicle handling lines live in-game without restarting.
+* **[GTA Selector](https://github.com/ChasityMods/GTA-SA-Selector-Skin-Vehicle-Spawner):** Visual menu for browsing and spawning peds and vehicles with offline preview images.
+* **[GPS Voice Navigation](https://github.com/ChasityMods/GTA-SA-GPS-Voice-Navigation-SAMP):** Pure Lua navigation featuring road pathfinding, voice callouts, and minimap routes.
+* **[GTA Graffiti Tags](https://github.com/ChasityMods/GTA-SA-Graffiti-Tags-SAMP):** Spray local gang tags on walls for cinematic shots and roleplay edits.
+* **[No Vehicle Camera Auto-Center](https://github.com/ChasityMods/GTA-SA-No-Vehicle-Camera-Auto-Center):** Keeps the vehicle camera locked where you aim while driving.
 
 ---
 
