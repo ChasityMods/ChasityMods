@@ -3,13 +3,21 @@
 Welcome to my official GitHub profile! I am an independent modder creating **(Lua)** **CLEO** & **Texture** mods for **Grand Theft Auto: San Andreas** and **SA:MP (0.3.7-R5)**.
 
 🔗 **Official Modding Profile:** [View all my mods & videos on LibertyCity](https://libertycity.net/user/Chasity/)
-
----
+🔗 **Patreon (Full Editions & Updates):** [Patreon](https://www.patreon.com/ChasityMods)
 
 ## 🛠️ What I Create
 * **MoonLoader Scripts (`.lua`):** Customizable Lua scripts with /open-source/ settings and smooth controls.
 * **CLEO Scripts (`.cs`):** Lightweight, standalone gameplay enhancements, tools, and [SA:MP]-compatible utilities.
 * **Textures & Visuals:** Custom textures and visual improvements for GTA: San Andreas.
+
+## Mods & Editions
+
+Public **Lite / base versions** stay free here on GitHub and on LibertyCity.net.
+**Full Editions** and major feature updates are available on [Patreon](https://www.patreon.com/ChasityMods) to help support ongoing development.
+
+## Support Development
+
+If you enjoy these mods and want access to the **Full Editions**, **v2.0+ updates**, and future releases, you can support the project on Patreon.
 
 ---
 
