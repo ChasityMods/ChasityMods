@@ -22,11 +22,14 @@ If you enjoy these mods and want access to the **Full Editions**, **v2.0+ update
 ---
 
 ## ⭐ Featured Mods (Latest Releases)
-* **[Live Handling Manager](https://github.com/ChasityMods/GTA-SA-Live-Handling-Manager):** Edit, paste, save, and switch vehicle handling lines live in-game without restarting.
-* **[GTA Selector](https://github.com/ChasityMods/GTA-SA-Selector-Skin-Vehicle-Spawner):** Visual menu for browsing and spawning peds and vehicles with offline preview images.
-* **[GPS Voice Navigation](https://github.com/ChasityMods/GTA-SA-GPS-Voice-Navigation-SAMP):** Pure Lua navigation featuring road pathfinding, voice callouts, and minimap routes.
-* **[GTA Graffiti Tags](https://github.com/ChasityMods/GTA-SA-Graffiti-Tags-SAMP):** Spray local gang tags on walls for cinematic shots and roleplay edits.
-* **[No Vehicle Camera Auto-Center](https://github.com/ChasityMods/GTA-SA-No-Vehicle-Camera-Auto-Center):** Keeps the vehicle camera locked where you aim while driving.
+* **[True First Person — No Camera Auto-Center](https://github.com/ChasityMods/GTA-SA-True-First-Person-No-Auto-Center):** Removes first-person camera snap-back in all vehicles and on foot.
+* **[Piaggio Zip SP 98cc 2-Stroke Engine Sound](https://github.com/ChasityMods/GTA-SA-Piaggio-Zip-SP-98cc-Engine-Sound):** Multi-layered 98cc 2-stroke Faggio audio replacement.
+* **[Gilera Runner 180cc 2-Stroke Engine Sound](https://github.com/ChasityMods/GTA-SA-Gilera-Runner-180cc-Engine-Sound):** Dyno-recorded 180cc 2-stroke sound mod with dynamic pitch blending and smart auto-muting.
+* **[Live Handling Manager](https://github.com/ChasityMods/GTA-SA-Live-Handling-Manager):** Edit, paste, save, and switch `handling.cfg` lines live in-game without restarting.
+* **[Aerox 2Fast 70cc Engine Sound](https://github.com/ChasityMods/GTA-SA-Aerox-2Fast-70cc-Engine-Sound):** Custom Yamaha Aerox 2Fast 70cc racing scooter sound mod for Faggio and Pizzaboy.
+* **[GTA Selector](https://github.com/ChasityMods/GTA-SA-Selector-Skin-Vehicle-Spawner):** Visual menu for browsing and spawning all 299 peds and 206 vehicles with offline HD previews.
+
+*(All 13 GTA: San Andreas & SA:MP mods can be found under the **Repositories** tab above.)*
 
 ---
 
