@@ -4,6 +4,7 @@ Welcome to my official GitHub profile! I am an independent modder creating **Moo
 
 🔗 **Official Modding Profile:** [View all my mods & videos on LibertyCity](/user/Chasity/)  
 🔗 **Patreon (Full Editions & Exclusives):** [ChasityMods on Patreon](/ChasityMods)
+🔗 **Official Youtube Channel:** [ChasityMods on Youtube](https://www.youtube.com/@ChasityMods)
 
 ## 🛠️ What I Create
 * **MoonLoader Scripts (`.lua`):** Customizable Lua scripts with open-source settings, smooth performance, and zero ImGui or SAMPFUNCS bloat.
