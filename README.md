@@ -23,9 +23,9 @@ Public **Lite / base versions** stay free here on GitHub and on LibertyCity.net.
 * **[Fireworks [pyro technics]](https://github.com):** 12 firework types, 3D effects & 36 spatial WAV sounds.
 * **[True First Person](https://github.com/ChasityMods/GTA-SA-True-First-Person-No-Auto-Center):** First-person view without auto-centering (`Ctrl+7` menu).
 * **[Piaggio Zip SP 98cc Sound](https://github.com/ChasityMods/GTA-SA-Piaggio-Zip-SP-98cc-Engine-Sound):** Multi-layered 98cc 2-stroke Faggio engine sound mod.
+* **[Aerox 2Fast 70cc Sound](https://github.com/ChasityMods/GTA-SA-Aerox-2Fast-70cc-Engine-Sound):** Custom Yamaha Aerox 70cc racing scooter sound mod.
 * **[Gilera Runner 180cc Sound](https://github.com/ChasityMods/GTA-SA-Gilera-Runner-180cc-Engine-Sound):** Dyno-recorded 180cc 2-stroke Pizzaboy sound mod.
 * **[Live Handling Manager](https://github.com/ChasityMods/GTA-SA-Live-Handling-Manager):** Edit, paste & switch `handling.cfg` lines live in-game.
-* **[Aerox 2Fast 70cc Sound](https://github.com/ChasityMods/GTA-SA-Aerox-2Fast-70cc-Engine-Sound):** Custom Yamaha Aerox 70cc racing scooter sound mod.
 * **[Surfly Gravity & Collision Fix](https://github.com/ChasityMods/GTA-SA-Surfly-Gravity-Collision-Fix):** Restores proper vehicle collision & gravity on deactivation.
 * **[GTA Selector](https://github.com/ChasityMods/GTA-SA-Selector-Skin-Vehicle-Spawner):** Visual menu for all 299 skins & 206 vehicles.
 * **[GPS Voice Navigation](https://github.com/ChasityMods/GTA-SA-GPS-Voice-Navigation-SAMP):** Pure Lua A* road routing with voice callouts & minimap line.
